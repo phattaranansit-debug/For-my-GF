@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will you be my เบบี๋ของเรามั้ย? ❤️</title>
+    <!-- ลิงก์ดึงฟอนต์ Kanit เพื่อความสวยงาม -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Kanit', sans-serif;
+            background-color: #D2EAE7; /* เปลี่ยนสีพื้นหลังเป็นฟ้าพาสเทลแล้วครับ */
+            text-align: center;
+            padding-top: 150px;
+            overflow-x: hidden;
+        }
+        h1 {
+            color: #FDA4BA; /* สีชมพูหน้าแรกแบบเดิม */
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.15);
+            font-size: 2rem;
+            margin-bottom: 20px;
+            padding: 0 20px;
+        }
+        p {
+            color: #4a0e4e; /* สีข้อความแบบเดิม */
+            font-size: 1.2rem;
+            margin-bottom: 50px;
+            padding: 0 20px;
+        }
+        .btn-container {
+            position: relative;
+            display: inline-block;
+        }
+        button {
+            padding: 15px 40px;
+            font-size: 1.5rem;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            font-family: 'Kanit', sans-serif;
+            transition: all 0.3s ease;
+        }
+        #yes-btn {
+            background-color: #F79EC0; 
+            color: #FBEEBC; 
+            font-weight: bold;
+            box-shadow: 0px 5px 15px rgba(247, 158, 192, 0.6); 
+        }
+        #yes-btn:hover {
+            background-color: #FE7D6A;
+            color: white; 
+            transform: scale(1.1);
+        }
+        #no-btn {
+            background-color: #FC4E4E;
+            color: white;
+            position: absolute;
+            margin-left: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>เป็นแฟนกันมั้ยคะ ถ้าเป็นให้กดข้างล่างแล้วถ่ายรูปแลบลิ้นมา 😛</h1>
+    <p>(กดผิดถือว่าองุ่นพลาดนะ อั้มอุตส่าห์เขียนเองกับมือ)</p>
+
+    <div class="btn-container">
+        <button id="yes-btn" onclick="acceptLove()">ถ้าเป็นให้ถ่ายรูปแลบลิ้นมา! 🥰</button>
+        <button id="no-btn" onmouseover="moveButton()" ontouchstart="moveButton()">ไม่ดีกว่า 😛</button>
+    </div>
+
+    <script>
+        function acceptLove() {
+            alert("เย่! ขอบคุณนะค้าบที่รักที่ตอบตกลง ทีนี้ถ่ายรูปมาให้เค้าเลย ❤️ ตอนนี้เราเป็นแฟนกันแล้วนะคิคิ");
+            
+            // หน้าสุดท้ายคงค่าสีข้อความเดิมทั้งหมด
+            document.body.innerHTML = `
+                <h1 style="color: #FFD1DB; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);">รักเธอที่สุดในโลกกกกเลยยยยนะคะ 💖</h1>
+                <p style="color: #B8D188; font-size: 1.5rem; font-weight: bold;">จะดูแลอย่างดีเลยนะคะ จะไม่ทำให้เธอเสียใจ จะพาเธอกินให้อ้วนไปเลย 🐻🥞</p>
+            `;
+            document.body.style.backgroundColor = "#D2EAE7"; /* ล็อกสีฟ้าพาสเทลคงเดิม */
+            document.body.style.paddingTop = "200px";
+        }
+
+        function moveButton() {
+            var btn = document.getElementById('no-btn');
+            var x = Math.random() * (window.innerWidth - btn.offsetWidth - 20);
+            var y = Math.random() * (window.innerHeight - btn.offsetHeight - 20);
+            
+            btn.style.position = 'fixed';
+            btn.style.left = x + 'px';
+            btn.style.top = y + 'px';
+        }
+    </script>
+</body>
+</html>
